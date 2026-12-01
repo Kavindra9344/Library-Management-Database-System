@@ -1,6 +1,5 @@
 -- ============================================================
 -- LIBRARY MANAGEMENT DATABASE SYSTEM
--- Zen Class Project 2
 -- DBMS: MySQL 8.0+
 --
 -- IMPORTANT:
